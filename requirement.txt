@@ -1,0 +1,17 @@
+torch
+torchvision
+torchmetrics
+einops
+piq
+igraph
+graphviz
+numpy
+scipy
+matplotlib
+tensorboard
+opencv-python
+pillow
+argparse
+igraph
+matplotlib
+pandas

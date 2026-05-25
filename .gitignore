@@ -1,0 +1,32 @@
+# Ignore compiled output
+*.o
+*.exe
+*.dll
+
+# Ignore log files
+*.log
+*.d11
+*.lib
+# Ignore temporary files
+*~
+*.tmp
+
+# Ignore IDE-specific files
+.idea/
+.vscode/
+
+# Ignore node_modules for JavaScript projects
+node_modules/
+
+# Ignore environment variables
+.env
+
+env/
+
+models/__pycache__/
+
+output/
+
+__pycache__/
+
+data/
